@@ -52,6 +52,10 @@ To run the separate retrieval smoke demo and tests:
 
 On Linux or macOS, replace `.\.venv\Scripts\python.exe` with `.venv/bin/python`. The demos use temporary data roots and do not touch an existing `SECURITY_RAG_ROOT`.
 
+## Retrieval benchmark
+
+Run `python -m security_rag.benchmark` in the installed environment. On five fictional documents, hybrid search found the right source first for 5/5 answerable queries, compared with 3/5 for exact search. Hybrid also returned related documents for one question the corpus couldn't answer. The [benchmark write-up](docs/RETRIEVAL-BENCHMARK.md) shows the source references and how the results were counted.
+
 ## The investigation
 
 **Question:** Can simulated Account A read Account B's owner-only note by guessing its ID?
